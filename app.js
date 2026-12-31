@@ -8,7 +8,6 @@ const ROOM_STYLE = {
   Garden: { icon: '✳', bg: '#e7efdf', ink: '#688760' },
   Outside: { icon: '⌂', bg: '#eee9df', ink: '#8b7c62' },
 };
-const REPEAT_DAYS = { Weekly: 7, Monthly: 30, Quarterly: 90, Yearly: 365 };
 const $ = (id) => document.getElementById(id);
 
 function todayIso() {

@@ -18,6 +18,13 @@
 
 If the remote advances, fetch and inspect before rebasing. Keep the newest portfolio content, reapply only this project's changes, rebuild, and push normally.
 
+## First-release checks
+
+- `node --check app.js` passed after the final source update.
+- The portfolio build generated `/projects/tendhome` as a static case study.
+- The existing portfolio lint issue also applies here: `Contact.tsx:256` reports an unescaped apostrophe and `postcss.config.mjs` reports a warning. These unrelated files are untouched.
+- The GitHub Pages workflow has a non-blocking Node.js 20 to 24 runner warning; deployment still succeeds.
+
 ## Workspace Git note
 
 If Git reports `detected dubious ownership` for this new Windows workspace repo, use a command-scoped exception:
