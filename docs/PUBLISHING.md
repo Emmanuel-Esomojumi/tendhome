@@ -34,3 +34,9 @@ git -c safe.directory=C:/black_hole/tendhome -C C:\black_hole\tendhome status --
 ```
 
 Do not change global Git safety settings.
+
+## Visual refresh notes (2026-12-31)
+
+- `refinement.css` adds the violet-and-copper home-workshop look, bigger type and touch controls, and roomier task rows without changing the routine and completion data model.
+- Active, due-soon, and completed controls still use the same local task state; recurring tasks continue to advance when checked off.
+- Publish `index.html`, `style.css`, `refinement.css`, and `app.js` together. Check the script with `node --check app.js`, then rebuild and publish the portfolio copy.

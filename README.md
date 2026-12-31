@@ -1,6 +1,6 @@
-# TendHome
+# TendHome — The Home Rhythm
 
-TendHome is a simple home-care planner for recurring routines and small maintenance jobs. Keep what needs doing in one place, see what is coming up, and check things off as you go.
+TendHome is a home-care planner for the small jobs that keep a home feeling looked after. Its house board turns repeating routines into visible, room-labelled jobs, moves the next due date forward when one is done, and keeps a recent record of the work already finished.
 
 ## Run it
 
@@ -13,6 +13,7 @@ Open `index.html` in a modern browser. No install, account, server, or connected
 - Mark a routine done; recurring jobs move to their next date.
 - Browse active tasks, due-soon tasks, and completed work.
 - Keep task history and routines in browser local storage.
+- Explore sample routines across rooms and repeat intervals before setting up your own home.
 
 The first visit shows sample routines. Data stays in the current browser; there are no external notifications or calendar integrations.
 
@@ -20,5 +21,6 @@ The first visit shows sample routines. Data stays in the current browser; there 
 
 - `index.html` — home-care board and routine form
 - `style.css` — responsive design
+- `refinement.css` — architectural colour system, clearer schedule cards, and larger mobile type
 - `app.js` — task, recurrence, history, and local storage behavior
 - `docs/PUBLISHING.md` — GitHub and portfolio release workflow
